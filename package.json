@@ -8,8 +8,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^5.1.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cHr1S1T1aN/repositorio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/cHr1S1T1aN/repositorio/issues"
+  },
+  "homepage": "https://github.com/cHr1S1T1aN/repositorio#readme",
+  "description": ""
 }

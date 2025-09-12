@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Consumindo API</title>
+</head>
+<body>
+    <h1>Enviar os parametros para minha api</h1>
+    <input type="text" id="entrada" placeholder="digite algo">
+    <button onclick="enviar()">Enviar</button>
+    <p id="resposta"></p>
+    <script>
+        function enviar(){
+            const texto = document.getElementById('entrada').value
+            fetch(`/minecraft/:escolha?mensagem=${encodeURIComponent(texto)}`)
+            .then(response=>response.text())
+            .then(data=>{
+                document.getElementById('resposta').innerHTML= data
+            })
+        }
+    </script>
+</body>
+</html>
